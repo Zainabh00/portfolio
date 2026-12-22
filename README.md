@@ -1,9 +1,9 @@
 # 🌐 Personal Portfolio Website
 
-A clean and professional personal portfolio website built to showcase my projects, skills, and experience as an aspiring Data Analyst.
+A clean and professional personal portfolio website built to showcase my projects, skills, and experience in IT support and data analysis.
 
 ## 🔗 Live Demo
-[zainabh00.github.io/Personal-portfolio](https://zainabh00.github.io/portfolio)
+[zainabh00.github.io/portfolio](https://zainabh00.github.io/portfolio/)
 
 ---
 
@@ -11,8 +11,8 @@ A clean and professional personal portfolio website built to showcase my project
 
 - **Hero** — Introduction and quick links
 - **About** — Education, experience, and focus area
-- **Projects** — Face Recognition System, Sales Analysis, Portfolio Website
-- **Skills** — SQL, Python, Power BI, Excel, HTML/CSS, Git
+- **Projects** — IT Support Ticket Analysis, Stock Market Dashboard (Tableau), Sales Analysis, Face Recognition System, Portfolio Website
+- **Skills** — SQL, Python, Power BI, Tableau, Excel, Troubleshooting, HTML/CSS, Git
 - **Contact** — LinkedIn and Email
 
 ---
@@ -31,5 +31,5 @@ A clean and professional personal portfolio website built to showcase my project
 ## 👩‍💻 Author
 
 **Zainab Al Obaid**
-- LinkedIn: [linkedin.com/in/zainab-al-obaid-34748a287](https://www.linkedin.com/in/zainab-al-obaid-34748a287)
+- LinkedIn: [linkedin.com/in/zainab-al-obaid](https://www.linkedin.com/in/zainab-al-obaid)
 - GitHub: [github.com/Zainabh00](https://github.com/Zainabh00)
